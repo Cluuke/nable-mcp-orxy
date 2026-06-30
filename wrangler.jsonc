@@ -9,7 +9,7 @@
   // Create it with:  wrangler kv namespace create OAUTH_KV
   // then paste the returned id below.
   "kv_namespaces": [
-    { "binding": "OAUTH_KV", "id": "PASTE_YOUR_KV_NAMESPACE_ID_HERE" }
+    { "binding": "OAUTH_KV", "id": "79b48e988c7742848c65e60c402ad33d" }
   ],
 
   // Upstream N-able MCP endpoint. Default is READ-ONLY (safe).
