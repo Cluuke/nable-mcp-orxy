@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nable-mcp-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-06-01",
+  "observability": { "enabled": true },
+
+  // The OAuth provider library persists tokens/grants/clients here.
+  // Create it with:  wrangler kv namespace create OAUTH_KV
+  // then paste the returned id below.
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV", "id": "PASTE_YOUR_KV_NAMESPACE_ID_HERE" }
+  ],
+
+  // Upstream N-able MCP endpoint. Default is READ-ONLY (safe).
+  // Switch to "https://api.n-able.com/mcp" for full read/write (scripts,
+  // device changes) only once you've tested and accept the risk.
+  "vars": {
+    "NABLE_MCP_URL": "https://api.n-able.com/mcp-read-only"
+  }
+
+  // Secrets are NOT set here. Set them with wrangler secret put:
+  //   NABLE_API_TOKEN     -> your N-able API token (the upstream credential)
+  //   PROXY_GATE_SECRET   -> a shared access code your team enters to authorize
+}
