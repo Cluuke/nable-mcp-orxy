@@ -16,7 +16,7 @@
   // Switch to "https://api.n-able.com/mcp" for full read/write (scripts,
   // device changes) only once you've tested and accept the risk.
   "vars": {
-    "NABLE_MCP_URL": "https://api.n-able.com/mcp-read-only"
+    "NABLE_MCP_URL": "https://api.n-able.com/mcp"
   }
 
   // Secrets are NOT set here. Set them with wrangler secret put:
